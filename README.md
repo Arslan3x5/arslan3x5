@@ -167,12 +167,22 @@ Tracks the runtime status of the 200 most-liked Hugging Face Spaces and makes hi
 ##
 
 ### 📊 GitHub Stats
-
 <p align="center">
-  <img height="170" src="https://github-readme-stats-five-woad-84.vercel.app/api?username=arslan3x5-S&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00C7B7&icon_color=00C7B7&text_color=FFFFFF" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats-five-woad-84.vercel.app/api/top-langs/?username=arslan3x5-S&layout=compact&langs_count=10&hide_border=true&bg_color=0D1117&title_color=00C7B7&text_color=FFFFFF" alt="Top languages" />
+  <img
+    height="170"
+    src="https://github-readme-stats-five-woad-84.vercel.app/api?username=arslan3x5&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00C7B7&icon_color=00C7B7&text_color=FFFFFF"
+    alt="GitHub Statistics"
+  />
+  <img
+    height="170"
+    src="https://github-readme-stats-five-woad-84.vercel.app/api/top-langs/?username=arslan3x5&layout=compact&langs_count=10&hide_border=true&bg_color=0D1117&title_color=00C7B7&text_color=FFFFFF"
+    alt="Most Used Programming Languages"
+  />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=arslan3x5-S&label=Profile+views&color=00C7B7&style=flat" alt="Profile views" />
+  <img
+    src="https://komarev.com/ghpvc/?username=arslan3x5&label=Profile%20Views&color=00C7B7&style=flat"
+    alt="Profile Views"
+  />
 </p>
